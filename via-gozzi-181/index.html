@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apertura portone</title>
+</head>
+<body>
+  <h3 id="status">Sto aprendo il portone…</h3>
+
+  <script src="../config.js"></script>
+  <script>
+    const DEVICE_ID = "30c9224ca8bc";
+
+    openComfyHostDoor(DEVICE_ID)
+      .then(() => {
+        document.body.innerHTML =
+          "<h2>✅ Door opened</h2>" +
+          "<p>Welcome to Roma from Key&Stay!</p>";
+      })
+      .catch(error => {
+        document.body.innerHTML =
+          "<h2>❌ Errore</h2>" +
+          "<p>Riprova.</p>" +
+          "<small>" + error.message + "</small>";
+      });
+  </script>
+</body>
+</html>
