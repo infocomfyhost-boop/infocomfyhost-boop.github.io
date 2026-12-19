@@ -1,7 +1,7 @@
 // Configurazione centrale Shelly - ComfyHost
 window.COMFYHOST_SHELLY = {
   SERVER_URI: "https://shelly-234-eu.shelly.cloud",
-  AUTH_KEY: "INCOLLA_QUI_LA_TUA_AUTH_KEY"
+  AUTH_KEY: "M2MyYzlkdWlk31BD5EF51539AF8EE7F0F0EB878D2D73D8A9BA8A81C1AF74156E41C40D90B39D82BC0DAAA55283D3"
 };
 
 window.openComfyHostDoor = async function (deviceId) {
